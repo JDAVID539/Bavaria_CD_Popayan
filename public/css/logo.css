@@ -1,0 +1,31 @@
+/* Estilos para logos - Edita aquí los tamaños */
+
+.logo {
+  max-width: 180px !important;
+  height: auto !important;
+  width: auto !important;
+}
+
+@media (max-width: 768px) {
+  .logo {
+    max-width: 140px !important;
+  }
+}
+
+.footer-menu img {
+  max-width: 200px !important;
+  height: auto !important;
+}
+
+@media (max-width: 768px) {
+  .footer-menu img {
+    max-width: 160px !important;
+  }
+}
+
+/* Para cambiar tamaños futuros:
+   - Header navbar: modifica .logo { max-width: XXXpx }
+   - Footer: modifica .footer-menu img { max-width: XXXpx }
+   - Mobile: usa las reglas @media (max-width: 768px)
+*/
+

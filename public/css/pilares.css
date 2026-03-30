@@ -1,0 +1,214 @@
+.circulo-container {
+  position: relative;
+  width: 95vw;
+  max-width: 900px;
+  height: 95vw;
+  max-height: 900px;
+  margin: 60px auto;
+}
+
+.circulo-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  text-align: center;
+  color: #333;
+  background: rgba(255,255,255,0.9);
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.circulo-center h2 {
+  font-size: 2.5rem;
+  margin: 0;
+  font-weight: 700;
+  color: #D71920;
+}
+
+.circulo-center.pulse {
+  animation: pulse-center 2.5s ease-in-out infinite;
+}
+
+@keyframes pulse-center {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.08);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+  }
+}
+
+.card-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 260px;
+  height: 260px;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.card-item.entrance {
+  opacity: 1;
+}
+
+.item-0 { transform: translate(-50%, -50%) rotate(0deg)   translate(0, -320px) rotate(0deg); }
+.item-1 { transform: translate(-50%, -50%) rotate(72deg)  translate(0, -320px) rotate(-72deg); }
+.item-2 { transform: translate(-50%, -50%) rotate(144deg) translate(0, -320px) rotate(-144deg); }
+.item-3 { transform: translate(-50%, -50%) rotate(216deg) translate(0, -320px) rotate(-216deg); }
+.item-4 { transform: translate(-50%, -50%) rotate(288deg) translate(0, -320px) rotate(-288deg); }
+
+.card-pro-circulo {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.card-pro-circulo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.card-pro-circulo:hover {
+  transform: scale(1.15);
+  box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+}
+
+.card-pro-circulo:hover img {
+  transform: scale(1.1);
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.8) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 50%;
+}
+
+.card-pro-circulo:hover .card-overlay {
+  opacity: 1;
+}
+
+.card-overlay h4 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .circulo-container {
+    margin: 40px auto;
+  }
+
+  .card-item {
+    width: 180px;
+    height: 180px;
+  }
+
+  .item-0 { transform: translate(-50%, -50%) rotate(0deg)   translate(0, -220px) rotate(0deg); }
+  .item-1 { transform: translate(-50%, -50%) rotate(72deg)  translate(0, -220px) rotate(-72deg); }
+  .item-2 { transform: translate(-50%, -50%) rotate(144deg) translate(0, -220px) rotate(-144deg); }
+  .item-3 { transform: translate(-50%, -50%) rotate(216deg) translate(0, -220px) rotate(-216deg); }
+  .item-4 { transform: translate(-50%, -50%) rotate(288deg) translate(0, -220px) rotate(-288deg); }
+
+  .circulo-center {
+    width: 140px;
+    height: 140px;
+  }
+
+  .circulo-center h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Sección de información del pilar */
+.pilar-info-container {
+  background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+  padding: 60px 20px;
+  border-top: 3px solid #D71920;
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pilar-info-content {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.pilar-info-content h2 {
+  color: #D71920;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #D71920;
+  padding-bottom: 15px;
+}
+
+.pilar-info-content p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.btn-close-info {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: #D71920;
+  color: white;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-close-info:hover {
+  background: #a01416;
+  transform: rotate(90deg);
+}

@@ -1,0 +1,135 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    position: relative;
+    background: url('../images/cevada.png') center/cover no-repeat fixed;
+}
+.login-page::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 0;
+}
+.login-panel {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1140px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    border-radius: 28px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 35px 80px rgba(0,0,0,0.18);
+}
+.login-info {
+    position: relative;
+    background: linear-gradient(135deg, rgba(215,25,32,0.88) 0%, rgba(167,19,23,0.88) 100%), url('../images/cevada.png') center/cover no-repeat;
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff;
+}
+.login-info::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.28);
+}
+.login-info-content {
+    position: relative;
+    z-index: 1;
+}
+.login-info h1 {
+    font-size: clamp(2.8rem, 4vw, 3.8rem);
+    line-height: 1.02;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+.login-info p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 32px;
+    opacity: 0.95;
+}
+.login-info .btn-secondary {
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.28);
+    color: #fff;
+    padding: 14px 34px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: background 0.25s ease;
+}
+.login-info .btn-secondary:hover {
+    background: rgba(255,255,255,0.28);
+}
+.login-card {
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.login-card .title {
+    color: #d71920;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+.login-card .subtitle {
+    color: #6c757d;
+    margin-bottom: 32px;
+}
+.login-card .form-control {
+    border-radius: 16px;
+    padding: 18px 20px;
+    font-size: 1rem;
+}
+.login-card .btn-login {
+    background: #d71920;
+    border: none;
+    border-radius: 16px;
+    padding: 16px 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+.login-card .btn-login:hover {
+    background: #b61416;
+}
+.login-card .login-footer {
+    margin-top: 28px;
+    text-align: center;
+}
+.login-card .login-footer a {
+    color: #777;
+    text-decoration: none;
+}
+.login-card .alert {
+    border-radius: 16px;
+}
+@media (max-width: 991px) {
+    .login-panel {
+        grid-template-columns: 1fr;
+    }
+    .login-info,
+    .login-card {
+        padding: 40px 30px;
+    }
+}
+@media (max-width: 576px) {
+    .login-page {
+        padding: 20px 10px;
+    }
+    .login-info {
+        padding: 30px 20px;
+    }
+    .login-card {
+        padding: 30px 20px;
+    }
+}
